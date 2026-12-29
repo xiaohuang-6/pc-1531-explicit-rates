@@ -7,6 +7,7 @@ Zero PDFs or .tex sources are redistributed in this repository.
 """
 import json
 import math
+import os
 import pathlib
 import sys
 
@@ -22,7 +23,8 @@ arb = flint.arb
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
 DATA = REPO / "data"
-PDF_CACHE = REPO.parent.parent / "_pc1531_pdf_cache"
+_env_cache = os.environ.get("PC1531_PDF_CACHE", "")
+PDF_CACHE = pathlib.Path(_env_cache) if _env_cache else REPO.parent.parent / "_pc1531_pdf_cache"
 
 
 def main():

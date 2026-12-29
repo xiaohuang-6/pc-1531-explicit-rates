@@ -18,7 +18,7 @@
     "figs/fig3_certified_skewness.png": "af418b821f8a7bbbf86c8cde76e7d64209a6781f196f6c4f4ba0644d02fe289d",
     "log.md": "4100b19b9f2334847c7d494cff4ad3c3e79894eb283153336793c0cb62d37032",
     "proof.md": "75fc3b3c76f7bcf0105de6593d4b2ca489cc7a4b0166e5de4f57890896690f53",
-    "scripts/audit_literature.py": "a4e9fd9ba1a94b9f530a31c3153158db68d27f1612f64527ee35f08757d8539a",
+    "scripts/audit_literature.py": "c8faa1eb0f9861b3f7274d4392004f1f6e4ce5c8890afaeac999161524580245",
     "scripts/make_figures.py": "9e2bbddce4e3e39d9bb069e93b55337376a4d77c1a1178c24b24b132b39a7c9f",
     "scripts/prove_theorem_1.py": "8ec0ae301bdad855ae53478716a352b893f2ad7e1fa62c1a7225cbc3b66af836",
     "scripts/prove_theorem_2.py": "14d3bacb2d460aa040031682dca67591170673ea2146c9a63af9d93ca47fc418",
