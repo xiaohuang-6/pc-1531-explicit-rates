@@ -1,0 +1,178 @@
+{
+  "theorem": "T2_lee_packing_variance_anticoncentration",
+  "arb_dps": 80,
+  "lee_code_packing": {
+    "d2": {
+      "d": 2,
+      "modulus": 5,
+      "lee_density": "1/5",
+      "lee_density_float": 0.2,
+      "greedy_density": "1/21",
+      "improvement_factor": 4.2,
+      "min_torus_l1_dist": 3,
+      "exact_tiling_verified": true
+    },
+    "d3": {
+      "d": 3,
+      "modulus": 7,
+      "lee_density": "1/7",
+      "lee_density_float": 0.14285714285714285,
+      "greedy_density": "1/43",
+      "improvement_factor": 6.142857142857143,
+      "min_torus_l1_dist": 3,
+      "exact_tiling_verified": true
+    },
+    "d4": {
+      "d": 4,
+      "modulus": 9,
+      "lee_density": "1/9",
+      "lee_density_float": 0.1111111111111111,
+      "greedy_density": "1/73",
+      "improvement_factor": 8.11111111111111,
+      "min_torus_l1_dist": 3,
+      "exact_tiling_verified": true
+    },
+    "d5": {
+      "d": 5,
+      "modulus": 11,
+      "lee_density": "1/11",
+      "lee_density_float": 0.09090909090909091,
+      "greedy_density": "1/111",
+      "improvement_factor": 10.090909090909092,
+      "min_torus_l1_dist": 3,
+      "exact_tiling_verified": true
+    }
+  },
+  "threshold_truncation_upper_bounds": {
+    "exp1": {
+      "exact_identity": "F(t)^2 - Var(min(X,t)) = 2*(t*e^t - e^t + 1)*e^{-2t} >= 0",
+      "symbolic_proved": true,
+      "c2_upper_bound_formula": "max(1, d/2)",
+      "c2_ub_d2": 1.0,
+      "c2_ub_d3": 1.5,
+      "naive_c2_ub_d2": 3.0,
+      "improvement_d2": 3.0
+    },
+    "gam2": {
+      "exact_identity": "2*F(t)^2 - Var(min(X,t)) = e^{-2t}*((2t^2-2t-6)e^t + (3t^2+8t+6)), Taylor coeff 2(n-3)(n+1)/n! > 0 for n>=4",
+      "symbolic_proved": true,
+      "c2_upper_bound_formula": "2*max(1, d/2)",
+      "c2_ub_d2": 2.0,
+      "c2_ub_d3": 3.0,
+      "naive_c2_ub_d2": 6.0,
+      "improvement_d2": 3.0
+    },
+    "lap1": {
+      "exact_neg_identity": "2*F(-s) - Var(min(X,-s)) = F(-s)^2 >= 0 (s>=0)",
+      "diff_pos_expr": "(t*exp(t) + 1/4)*exp(-2*t)",
+      "diff_pos_scaled": "4*t*exp(t) + 1",
+      "diff_pos_grid_min": 4.122307244983324e-08,
+      "c2_upper_bound_formula": "2*(d+1) universal; numerical check supports 2*max(1,d/2)",
+      "c2_ub_universal_d2": 6.0,
+      "c2_ub_universal_d3": 8.0
+    },
+    "n01": {
+      "max_Var_over_F_grid": 0.9999999990618581,
+      "c2_ub_universal_d2": 3.0,
+      "c2_ub_universal_d3": 4.0
+    }
+  },
+  "forced_monomer_lower_and_anticoncentration": {
+    "d2_exp1": {
+      "t": 0.05,
+      "Delta": 0.75,
+      "m_u_lo": "0.336996723087916194",
+      "p_succ_lo": "5.14884632883598209e-5",
+      "lee_packing_density": "1/5",
+      "c2_lb_lo": "4.82704343328373321e-7",
+      "c2_lb_float": 4.827043433283733e-07,
+      "C_ac_continuous_hi": "1182.54053924641994",
+      "C_ac_float": 1182.54053924642,
+      "exponent_rate_binom_lo": "6.43605791104497761e-7"
+    },
+    "d2_gam2": {
+      "t": 0.25,
+      "Delta": 1.0,
+      "m_u_lo": "0.194700195767851217",
+      "p_succ_lo": "2.11538040687003498e-5",
+      "lee_packing_density": "1/5",
+      "c2_lb_lo": "3.52563401145005829e-7",
+      "c2_lb_float": 3.525634011450058e-07,
+      "C_ac_continuous_hi": "1383.68753199033568",
+      "C_ac_float": 1383.6875319903356,
+      "exponent_rate_binom_lo": "2.64422550858754372e-7"
+    },
+    "d2_n01": {
+      "t": -0.5,
+      "Delta": 0.75,
+      "m_u_lo": "0.264048995073224608",
+      "p_succ_lo": "0.000307448195856763408",
+      "lee_packing_density": "1/5",
+      "c2_lb_lo": "2.88232683615715695e-6",
+      "c2_lb_float": 2.882326836157157e-06,
+      "C_ac_continuous_hi": "483.932766399534426",
+      "C_ac_float": 483.93276639953444,
+      "exponent_rate_binom_lo": "3.84310244820954260e-6"
+    },
+    "d2_lap1": {
+      "t": -0.5,
+      "Delta": 0.75,
+      "m_u_lo": "0.227448997392237534",
+      "p_succ_lo": "0.000267424483835471850",
+      "lee_packing_density": "1/5",
+      "c2_lb_lo": "2.50710453595754859e-6",
+      "c2_lb_float": 2.5071045359575484e-06,
+      "C_ac_continuous_hi": "518.884168038376454",
+      "C_ac_float": 518.8841680383764,
+      "exponent_rate_binom_lo": "3.34280604794339812e-6"
+    },
+    "d3_exp1": {
+      "t": 0.05,
+      "Delta": 0.5,
+      "m_u_lo": "0.288474905190243348",
+      "p_succ_lo": "2.24965449141678365e-6",
+      "lee_packing_density": "1/7",
+      "c2_lb_lo": "6.69540027207376086e-9",
+      "c2_lb_float": 6.695400272073761e-09,
+      "C_ac_continuous_hi": "10040.8011984982729",
+      "C_ac_float": 10040.801198498273,
+      "exponent_rate_binom_lo": "2.00862008162212826e-8"
+    },
+    "d3_gam2": {
+      "t": 0.25,
+      "Delta": 1.0,
+      "m_u_lo": "0.194700195767851217",
+      "p_succ_lo": "2.20495394190786497e-7",
+      "lee_packing_density": "1/7",
+      "c2_lb_lo": "2.62494516893793449e-9",
+      "c2_lb_float": 2.6249451689379343e-09,
+      "C_ac_continuous_hi": "16036.0175607528102",
+      "C_ac_float": 16036.01756075281,
+      "exponent_rate_binom_lo": "1.96870887670345087e-9"
+    },
+    "d3_n01": {
+      "t": -0.5,
+      "Delta": 0.5,
+      "m_u_lo": "0.176032663382149739",
+      "p_succ_lo": "4.29767244585326511e-5",
+      "lee_packing_density": "1/7",
+      "c2_lb_lo": "1.27906918031347176e-7",
+      "c2_lb_float": 1.2790691803134718e-07,
+      "C_ac_continuous_hi": "2297.25721364093993",
+      "C_ac_float": 2297.25721364094,
+      "exponent_rate_binom_lo": "3.83720754094041528e-7"
+    },
+    "d3_lap1": {
+      "t": -0.5,
+      "Delta": 0.5,
+      "m_u_lo": "0.151632664928158356",
+      "p_succ_lo": "3.70196935859761611e-5",
+      "lee_packing_density": "1/7",
+      "c2_lb_lo": "1.10177659482071908e-7",
+      "c2_lb_float": 1.101776594820719e-07,
+      "C_ac_continuous_hi": "2475.19757023352884",
+      "C_ac_float": 2475.197570233529,
+      "exponent_rate_binom_lo": "3.30532978446215724e-7"
+    }
+  }
+}
